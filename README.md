@@ -1,4 +1,4 @@
-# On Problems 18 and 20 of Sárközy’s list
+# A note on Problems 18 and 20 of Sárközy’s list
 
 **Yuchen Ding and Honghu Liu** · [Read the paper (PDF)](Ding-Liu-Sarkozy18.pdf)
 
